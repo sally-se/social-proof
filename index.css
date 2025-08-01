@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: grid;
+    place-items: center;
+    min-height: 100hv;
+    background-color: black;
+    font-family: "League Spartan", sans-serif;
+}
+.container{
+    background-color: hsl(0, 0%, 100%);
+    height: 450px;
+    width: 900px;
+    margin: 5rem;
+    padding: 3rem 5rem 0 5rem;
+}
+.details{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.wrapper{
+    margin: 10px;
+    margin-right: 2rem;
+}
+h1{
+    font-size: 2.3rem;
+    line-height: 2rem;
+    color: hsl(300, 43%, 22%);
+}
+p{
+    font-size: 13px;
+    font-weight: 400;
+    margin-top: 15px;
+    color: hsl(303, 10%, 53%);
+}
+.item{
+    display: flex;
+    font-size: 15px;
+    color: hsl(300, 43%, 22%);
+    background-color: hsl(300, 24%, 96%);
+    max-width: max-content;
+    font-weight: 700;
+    padding: 0.5rem;
+    padding-left: 1.3rem;
+    padding-right: 2rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+}
+.rate .item:nth-child(1){
+    margin-left: -2rem;
+}
+.rate .item:nth-child(2){
+    padding-right: 1rem;
+}
+.rate .item:nth-child(3){
+    margin-left: 2rem;
+}
+.stars{
+    margin-right: 1.3rem;
+}
+.stars img{
+    height: 13px;
+}
+.verified{
+    display: flex;
+    font-size: 11px;
+    color: hsl(0, 0%, 100%);
+   
+}
+.verified img{
+    border-radius: 50%;
+    height: 30px;
+    margin-left: -6rem;
+    margin-right: 1rem;
+    
+}
+.buyer1{
+    background-color: hsl(300, 43%, 22%);
+    margin: 13px;
+    padding: 15px;
+    margin-bottom: 2rem;
+    height: 145px;
+    width: 800px;
+    border-radius: 5px;
+}
+.buyer2{
+    background-color: hsl(300, 43%, 22%);
+    margin: 13px;
+    padding: 15px;
+    margin-top: 1.5rem;
+    height: 145px;
+    width: 800px;
+    border-radius: 5px;
+}
+.buyer3{
+    background-color: hsl(300, 43%, 22%);
+    margin: 13px 0 13px 13px;
+    padding: 15px;
+    margin-top: 2.5rem;
+    height: 145px;
+    width: 800px;
+    border-radius: 5px;
+}
+#profile{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -5px;
+    margin-bottom: 15px;
+    margin-left: 2rem;
+}
+h3{
+    margin-bottom: 2px;
+    font-size: 13px;
+}
+span{
+   color: hsl(333, 80%, 67%);
+}
+@media (max-width: 540px) {
+    .container{
+        height: 1174px;
+        width: 300px;
+        padding: 20px;
+        text-align: center;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+    .details{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+    
+    }
+    h1{
+        font-size: 28px;
+        line-height: 20px;
+    }
+    p{
+        font-size: 12px;
+    }
+    .item{
+        display: flex;
+        flex-direction: column;
+        padding: 1rem;
+        padding-left: 3rem;
+        padding-right: 4rem;
+        font-size: 13px;
+    }
+    .stars{
+        margin-right: 0.5rem;
+    }
+    .rate .item:nth-child(1){
+        margin-left: 0;
+        padding-right: 4rem;
+    }
+    .rate .item:nth-child(2){
+        margin-right: 0;
+        padding-left: 2rem;
+        padding-right: 3.5rem;
+    }
+    .rate .item:nth-child(3){
+        margin-left: 0rem;
+        padding-left: 2.5rem;
+    }
+    .verified{
+        display: flex;
+        flex-direction: column;
+        font-size: 13px;
+        margin-left: -15px;
+        margin-right: -15px;
+        text-align: left;
+    
+    }
+    .buyer1{
+        margin-top: 1rem;
+        height: auto;
+        width:auto;
+    
+    }
+    .buyer2{
+        margin-top: -1rem;
+        height: auto;
+        width:auto;
+    }
+    .buyer3{
+        margin-top: 0.2rem;
+        height: auto;
+        width:auto;
+        margin-right: 10px;
+    }
+    #profile{
+    margin-top: 1rem;
+    margin-left: -1rem;
+}
+}
